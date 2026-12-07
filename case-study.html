@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دراسة حالة: قالب «ليان» لصالونات وسبا | Abdelhady</title>
+<meta name="description" content="كيف بنيت قالب موقع عربي وإنجليزي لصالونات التجميل والسبا، وحجز على واتساب من غير نظام حجز مدفوع. ديمو، مش شغل عميل.">
+<meta name="theme-color" content="#fff8f5">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Tajawal-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .cs{--cs-w:min(760px,100% - 2.5rem)}
+  .cs-top{position:sticky;inset-block-start:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-block-end:1px solid var(--line)}
+  .cs-top .in{display:flex;align-items:center;gap:1rem;min-block-size:64px;inline-size:min(1100px,100% - 2.5rem);margin-inline:auto}
+  .cs-top a.back{font-weight:700;text-decoration:none;color:var(--accent-deep);display:inline-flex;align-items:center;gap:.4rem}
+  .cs-top .who{margin-inline-start:auto;font-weight:700}
+  .cs-hero{padding-block:clamp(2.4rem,6vw,4.5rem) clamp(1.6rem,4vw,2.6rem);border-block-end:1px solid var(--line)}
+  .cs-hero .in,.cs .in{inline-size:var(--cs-w);margin-inline:auto}
+  .cs-badge{display:inline-flex;align-items:center;gap:.45rem;background:var(--soft);color:var(--accent-deep);border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;font-weight:700;font-size:.9rem;margin-block-end:1rem}
+  .cs-badge i{inline-size:8px;block-size:8px;border-radius:50%;background:var(--accent);display:block}
+  .cs h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.35;margin-block-end:.6em}
+  .cs .dek{font-size:clamp(1.05rem,2.2vw,1.22rem);color:var(--muted);margin:0}
+  .cs-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-block-start:1.4rem;color:var(--muted);font-size:.95rem}
+  .cs-meta b{color:var(--ink);font-weight:700}
+  .cs section{padding-block:clamp(2rem,4.5vw,3rem)}
+  .cs h2{font-size:clamp(1.35rem,3.4vw,1.8rem);line-height:1.4;margin-block-end:.7em}
+  .cs h2 .n{display:inline-flex;align-items:center;justify-content:center;inline-size:1.9rem;block-size:1.9rem;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:.95rem;margin-inline-end:.5rem;vertical-align:middle}
+  .cs p{font-size:1.075rem}
+  .cs .quote-line{border-inline-start:4px solid var(--accent);padding-inline-start:1rem;color:var(--ink);font-weight:500;margin-block:1.4rem}
+  .cs-cards{display:grid;gap:1rem;grid-template-columns:1fr;margin-block-start:1.4rem}
+  @media (min-width:680px){.cs-cards{grid-template-columns:1fr 1fr}}
+  .cs-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.15rem 1.2rem;box-shadow:var(--shadow)}
+  .cs-card h3{font-family:"Tajawal",sans-serif;font-size:1.08rem;margin:0 0 .35rem;font-weight:700}
+  .cs-card p{margin:0;font-size:.98rem;color:var(--muted);line-height:1.7}
+  .cs-steps{list-style:none;padding:0;margin:1.2rem 0 0;counter-reset:s}
+  .cs-steps li{counter-increment:s;position:relative;padding-inline-start:3rem;margin-block-end:1.05rem}
+  .cs-steps li::before{content:counter(s);position:absolute;inset-inline-start:0;inset-block-start:.15rem;inline-size:2rem;block-size:2rem;border-radius:50%;background:var(--soft);color:var(--accent-deep);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:700}
+  .cs-steps b{display:block}
+  .cs-steps span{color:var(--muted);font-size:.98rem}
+  .cs-check{list-style:none;padding:0;margin:1.2rem 0 0}
+  .cs-check li{position:relative;padding-inline-start:2rem;margin-block-end:.75rem;color:var(--ink)}
+  .cs-check li::before{content:"";position:absolute;inset-inline-start:.1rem;inset-block-start:.55em;inline-size:.8rem;block-size:.45rem;border-left:3px solid var(--accent);border-bottom:3px solid var(--accent);transform:rotate(-45deg)}
+  .cs-fig{margin:1.6rem 0}
+  .cs-fig img{inline-size:100%;block-size:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .cs-fig figcaption{color:var(--muted);font-size:.92rem;margin-block-start:.6rem;text-align:center}
+  .cs-note{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:1.2rem 1.3rem}
+  .cs-note h3{font-family:"Tajawal",sans-serif;margin:0 0 .5rem;font-size:1.05rem}
+  .cs-note p{margin:0;font-size:.99rem}
+  .cs-note p + p{margin-block-start:.7rem}
+  .cs-cta{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:1.5rem;text-align:center;box-shadow:var(--shadow)}
+  .cs-cta .row{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-block-start:1rem}
+  .cs-foot{padding-block:2rem;border-block-start:1px solid var(--line);color:var(--muted);font-size:.92rem}
+  .cs-foot .in{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+  .cs-foot a{color:var(--accent-deep)}
+  @media (max-width:560px){.cs-top .who{display:none}}
+</style>
+</head>
+<body class="cs">
+
+<nav class="cs-top"><div class="in">
+  <a class="back" href="index.html"><span aria-hidden="true">→</span> رجوع للديمو</a>
+  <span class="who">Abdelhady</span>
+</div></nav>
+
+<header class="cs-hero"><div class="in">
+  <span class="cs-badge"><i></i> ديمو — مش شغل عميل</span>
+  <h1>قالب «ليان»: موقع لصالون وسبا، عربي أول، وحجز على واتساب</h1>
+  <p class="dek">موقع من ٧ صفحات لصالونات التجميل والسبا، عربي وإنجليزي باتجاه صحيح، والحجز فيه بيتم على واتساب من غير نظام حجز مدفوع. الموقع اللي بتشوفه ديمو: الأسماء والأرقام والصور فيه وهمية.</p>
+  <div class="cs-meta">
+    <span><b>الدور:</b> الفكرة، اختيار السوق، تجربة الاستخدام</span>
+    <span><b>الشغل:</b> موقع static بـ HTML/CSS/JS</span>
+    <span><b>الحالة:</b> ديمو للعرض</span>
+  </div>
+</div></header>
+
+<main>
+  <section><div class="in">
+    <h2><span class="n">١</span> المشكلة</h2>
+    <p>صالون صغير فيه ٣ أو ٤ كراسي بيدير مواعيده بالرسايل: العميلة بتكتب على واتساب، وصاحبة الصالون بترد بين عميلة والتانية، والمواعيد بتتوه. البديل المعتاد نظام حجز باشتراك شهري ولوحة تحكم، وده مصاريف وشغل تعلّم زيادة على صالون بالحجم ده.</p>
+    <p>وفي نفس الوقت القوالب العربية الجاهزة غالباً مترجمة: النص عربي والتصميم لسه LTR، فالمسافات والقوائم والأيقونات بتطلع مقلوبة، والخط بيتحمّل من سيرفر خارجي.</p>
+    <p class="quote-line">السؤال اللي بنيت عليه المشروع: إزاي العميلة تحجز في أربع خطوات من غير ما تتعلم نظام جديد، والموقع يفضل عربي من الأول مش ترجمة؟</p>
+  </div></section>
+
+  <section><div class="in">
+    <h2><span class="n">٢</span> القرارات اللي شكّلت الموقع</h2>
+    <div class="cs-cards">
+      <div class="cs-card"><h3>عربي أول، مش مترجم</h3><p>الاتجاه RTL من أول وسم في الصفحة، والتنسيق كله بمسافات منطقية (<span dir="ltr">inline-start / inline-end</span>) فالصفحة العربية والإنجليزية بتستخدموا نفس الملف. خط Tajawal مستضاف مع الموقع، مش محمّل من جوجل.</p></div>
+      <div class="cs-card"><h3>الحجز على واتساب</h3><p>مفيش نظام حجز ولا حساب للعميلة ولا اشتراك شهري. الموقع بيكتب رسالة واتساب جاهزة فيها الخدمة والأخصائية والتاريخ والوقت، والعميلة بتبعت الرسالة بنفسها. صاحبة الصالون مش بتتعلم حاجة جديدة، بتستقبل رسالة عادية.</p></div>
+      <div class="cs-card"><h3>صفحة لكل خدمة</h3><p>سبع صفحات: الرئيسية، الخدمات والأسعار، صفحة تفاصيل لكل خدمة، الفريق، المعرض، العروض، والتواصل. الزائرة توصل للسعر والمدة من غير ما تسأل.</p></div>
+      <div class="cs-card"><h3>أربع باليتات</h3><p>وردي، أخضر، لافندر، وأسود وذهبي. الباليتة كلها متغيّرات لون في مكان واحد، فالصالون يختار شكله من غير ما يتلمس التصميم.</p></div>
+    </div>
+  </div></section>
+
+  <section><div class="in">
+    <h2><span class="n">٣</span> إزاي الحجز بيشتغل</h2>
+    <ol class="cs-steps">
+      <li><b>تختار الخدمة</b><span>القائمة مقسّمة على أقسام، وجنب كل خدمة سعرها ومدتها.</span></li>
+      <li><b>تختار الأخصائية</b><span>القائمة بتتفلتر لوحدها: بتعرض بس الأخصائيات اللي بيقدّموا الخدمة اللي اتاختارت.</span></li>
+      <li><b>تختار التاريخ والوقت</b><span>المواعيد بتتولّد من مواعيد عمل الصالون. لو اليوم مقفول بتظهر رسالة، ولو اليوم هو النهاردة الأوقات اللي فاتت أو القريبة بتتشال.</span></li>
+      <li><b>تكتب اسمها وتضغط زرار واحد</b><span>بيفتح واتساب الصالون برسالة فيها كل التفاصيل، وهي بس تبعت.</span></li>
+    </ol>
+    <figure class="cs-fig">
+      <img src="assets/img/case-booking.jpg" alt="نموذج الحجز على واتساب في صفحة التواصل">
+      <figcaption>نموذج الحجز: الخدمة، الأخصائية، التاريخ، الوقت، الاسم — وبعدين رسالة واتساب جاهزة.</figcaption>
+    </figure>
+  </div></section>
+
+  <section><div class="in">
+    <h2><span class="n">٤</span> اللي لازم يتختبر قبل ما يتسلّم لأي صالون</h2>
+    <ul class="cs-check">
+      <li>القلب بين العربي والإنجليزي: نفس التنسيق لازم يشتغل في الاتجاهين من غير ما حاجة تخرج بره مكانها.</li>
+      <li>الموبايل الأول: القائمة، الأزرار، والجريد على شاشة ٣٩٠ بكسل.</li>
+      <li>المواعيد: يوم مقفول، ويوم النهاردة بعد آخر معاد، وخدمة مش موجودة عند الأخصائية.</li>
+      <li>إن مفيش بيانات بتتحفظ: مفيش سيرفر ولا قاعدة بيانات ولا كوكيز للعميلات، والرسالة بتتبعت من واتساب العميلة نفسها.</li>
+      <li>السرعة: كل الرسومات SVG مرسومة بالكود، فمفيش صور فوتوغرافية بتتقل الصفحة.</li>
+      <li>الوصول: التبويب بالكيبورد، ووصف للصور، وتباين الألوان في الأربع باليتات.</li>
+    </ul>
+    <figure class="cs-fig">
+      <img src="assets/img/case-home.jpg" alt="الصفحة الرئيسية للقالب بالعربي">
+      <figcaption>الصفحة الرئيسية: الصالون، الخدمات بأسعارها، العروض، ونموذج الحجز في نفس الصفحة.</figcaption>
+    </figure>
+  </div></section>
+
+  <section><div class="in">
+    <h2><span class="n">٥</span> ملاحظة صريحة</h2>
+    <div class="cs-note">
+      <h3>عن الشغل نفسه</h3>
+      <p>ده ديمو اتعمل كجزء من مشروع قوالب جاهزة، ومفيش صالون حقيقي دفع فيه فلوس. الأسماء والأسعار والصور والمواعيد كلها وهمية.</p>
+      <p>الكود اتبنى بمساعدة أدوات ذكاء اصطناعي. أنا اخترت الفكرة والسوق واللي محتاجاه الصالون، وحدّدت تجربة الحجز والتفاصيل اللي بتفرق — والكود نفسه مش مكتوب بإيدي سطر بسطر.</p>
+      <p>لو حد سألني عن المشروع، هشرح القرارات دي وأسبابها، وأوري الفلو شغال قدامه.</p>
+    </div>
+  </div></section>
+
+  <section><div class="in">
+    <div class="cs-cta">
+      <h2 style="margin-block-end:.3em">شوف القالب شغال</h2>
+      <p style="color:var(--muted);margin:0">سبع صفحات بالعربي والإنجليزي، وأربع باليتات ألوان.</p>
+      <div class="row">
+        <a class="btn" href="index.html">الصفحة الرئيسية</a>
+        <a class="btn ghost" href="contact.html#book">نموذج الحجز</a>
+        <a class="btn ghost" href="services.html">الخدمات والأسعار</a>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer class="cs-foot"><div class="in">
+  <span>© ٢٠٢٦ — دراسة حالة لقالب «ليان». ديمو، والبيانات وهمية.</span>
+  <a href="index.html">رجوع للديمو ↑</a>
+</div></footer>
+
+</body>
+</html>
