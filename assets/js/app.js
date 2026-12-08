@@ -174,7 +174,7 @@
   PAGES.home = function () {
     var h = T.home, feat = ["haircut", "keratin", "manicure", "facial", "hammam", "bridal"].map(serviceById).filter(Boolean);
     var why = h.why.map(function (w) { return '<div class="feat"><div class="ic" aria-hidden="true">' + w.icon + "</div><h3>" + esc(w.title) + "</h3><p>" + esc(w.text) + "</p></div>"; }).join("");
-    var stats = h.stats.map(function (s) { return "<div><b>" + esc(s.n) + "</b><span>" + esc(s.t) + "</span></div>"; }).join("");
+    var stats = h.stats.map(function (s) { return '<div><b class="phn">' + esc(s.n) + "</b><span>" + esc(s.t) + "</span></div>"; }).join("");
     var test = h.testimonials.map(function (q) { return '<figure class="quote" style="margin:0"><div class="stars" aria-hidden="true">★★★★★</div><p>“' + esc(q.text) + '”</p><cite>' + esc(q.name) + "</cite></figure>"; }).join("");
     return '<section class="hero"><div class="container"><div>' + openBadge() + '<span class="eyebrow" style="display:block">' + esc(h.hero.eyebrow) + "</span><h1>" + esc(h.hero.title) + '</h1><p class="lead">' + esc(h.hero.text) + '</p><div class="cta-row"><a class="btn" href="contact.html#book">' + esc(h.hero.cta1) + '</a><a class="btn ghost" href="services.html">' + esc(h.hero.cta2) + '</a></div><div class="stats">' + stats + '</div></div><div class="hero-art">' + A.hero(h.hero.artLabel) + "</div></div></section>" +
       '<section class="band"><div class="container">' + secHead("", h.featuredTitle, h.featuredIntro) + '<div class="grid g3">' + feat.map(serviceCard).join("") + '</div><p style="margin-block-start:1.6rem"><a class="btn ghost" href="services.html">' + esc(T.common.viewAll) + "</a></p></div></section>" +
