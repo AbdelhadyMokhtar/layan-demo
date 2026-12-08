@@ -264,7 +264,7 @@
 /* ================= PRO layer: reveal, count-up, treatment calculator ================= */
 (function () {
   "use strict";
-  var C = window.CONFIG || {};
+  var C = window.CONFIG || window.SALON_CONFIG || {};
   var RM = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   var STAG = ".card,.svc-card,.gcard,.calc-opts button";
   var CNT = ".stat b,.count b";
