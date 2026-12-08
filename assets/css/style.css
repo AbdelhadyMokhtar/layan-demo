@@ -240,3 +240,13 @@ details p{margin:.6rem 0 0;color:var(--muted)}
 
 /* phones: keep only the WhatsApp button so it does not cover the page CTAs */
 @media (max-width:560px){.floats .fbtn:not(.wa){display:none}.floats{gap:.5rem}}
+
+/* ---------- polish layer (visual pass) ---------- */
+:root{--s1:8px;--s2:16px;--s3:24px;--s4:40px;--s5:64px;
+  --sh-a:0 6px 18px -10px rgba(0,0,0,.18);--sh-b:0 22px 50px -28px rgba(0,0,0,.3)}
+.card{box-shadow:var(--sh-a)}
+.card:hover{box-shadow:var(--sh-b)}
+.prow .pv,.price,.amount{font-variant-numeric:tabular-nums;font-weight:700}
+h1,h2{overflow-wrap:break-word}
+section{padding-block:var(--s4)}
+.btn{transition:transform .18s,box-shadow .18s}
