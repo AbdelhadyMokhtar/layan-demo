@@ -250,3 +250,5 @@ details p{margin:.6rem 0 0;color:var(--muted)}
 h1,h2{overflow-wrap:break-word}
 section{padding-block:var(--s4)}
 .btn{transition:transform .18s,box-shadow .18s}
+/* phone/number bidi isolation */
+.phn{unicode-bidi:isolate;direction:ltr;display:inline-block;white-space:nowrap}
