@@ -28,7 +28,7 @@
 
   function fetchJSON(l) {
     if (cache[l]) return Promise.resolve(cache[l]);
-    return fetch("content/" + l + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) { cache[l] = j; return j; });
+    return fetch("content/" + l + ".json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (j) { cache[l] = j; return j; });
   }
 
   /* ---------- helpers ---------- */
