@@ -260,3 +260,183 @@
     $("#main").innerHTML = '<p class="container pad">Could not load content. Serve this folder over HTTP (see docs). / تعذر تحميل المحتوى، شغّل المجلد على خادم HTTP.</p>';
   });
 })();
+
+/* ================= PRO layer: reveal, count-up, treatment calculator ================= */
+(function () {
+  "use strict";
+  var C = window.CONFIG || {};
+  var RM = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  var STAG = ".card,.svc-card,.gcard,.calc-opts button";
+  var CNT = ".stat b,.count b";
+
+  function toNum(v) {
+    return parseFloat(String(v).replace(/[٠-٩]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩".indexOf(d); }).replace(/[^0-9.]/g, "")) || 0;
+  }
+  function animNum(el, to) {
+    if (!el) return; to = Math.round(to);
+    if (RM) { el.textContent = to.toLocaleString("en-US"); return; }
+    var from = toNum(el.textContent);
+    el.classList.remove("bump"); void el.offsetWidth; el.classList.add("bump");
+    if (from === to) { el.textContent = to.toLocaleString("en-US"); return; }
+    var t0 = performance.now(), D = 540;
+    function step(now) {
+      var k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = Math.round(from + (to - from) * e).toLocaleString("en-US");
+      if (k < 1) requestAnimationFrame(step); else el.textContent = to.toLocaleString("en-US");
+    }
+    requestAnimationFrame(step);
+  }
+  function countUp(el) {
+    if (el.__c) return; el.__c = 1;
+    var raw = el.textContent.trim();
+    var m = raw.match(/^([^0-9٠-٩]*)([0-9٠-٩][0-9٠-٩,.]*)([^0-9]*)$/);
+    if (!m) return;
+    var pre = m[1], digits = m[2], suf = m[3], target = toNum(digits);
+    if (!isFinite(target) || target <= 0) return;
+    if (RM) { el.textContent = raw; return; }
+    var dec = (digits.split(".")[1] || "").length, t0 = performance.now(), D = 900;
+    function step(now) {
+      var k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3), v = target * e;
+      el.textContent = pre + (dec ? v.toFixed(dec) : Math.round(v).toLocaleString("en-US")) + suf;
+      if (k < 1) requestAnimationFrame(step); else el.textContent = raw;
+    }
+    el.textContent = pre + (dec ? (0).toFixed(dec) : "0") + suf;
+    requestAnimationFrame(step);
+  }
+
+  var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function (es) {
+    es.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      if (en.target.hasAttribute("data-cnt")) countUp(en.target);
+      else en.target.classList.add("in");
+      io.unobserve(en.target);
+    });
+  }, { rootMargin: "0px 0px -6% 0px", threshold: 0.06 }) : null;
+  function watch(el) {
+    if (!io) { el.classList.add("in"); if (el.hasAttribute("data-cnt")) countUp(el); return; }
+    io.observe(el);
+  }
+  var busy = false;
+  function enhance() {
+    if (busy) return; busy = true;
+    var root = document.getElementById("main") || document.body;
+    if (root) {
+      Array.prototype.forEach.call(root.querySelectorAll("section,.band,.strip,.calc"), function (s) {
+        if (s.classList.contains("reveal") || s.closest(".hero") || s.id === "calc") return;
+        s.classList.add("reveal"); watch(s);
+      });
+      Array.prototype.forEach.call(root.querySelectorAll(STAG), function (el) {
+        if (el.classList.contains("reveal")) return;
+        var sibs = el.parentNode ? el.parentNode.children : [], idx = Array.prototype.indexOf.call(sibs, el);
+        el.classList.add("reveal");
+        el.style.setProperty("--d", Math.min(idx, 6) * 70 + "ms");
+        watch(el);
+      });
+      Array.prototype.forEach.call(root.querySelectorAll(CNT), function (el) {
+        if (el.hasAttribute("data-cnt")) return;
+        el.setAttribute("data-cnt", "1"); watch(el);
+      });
+    }
+    busy = false;
+  }
+
+  /* ---- treatment calculator ---- */
+  function waLink(x) { return "https://wa.me/" + (C.whatsapp || "") + "?text=" + encodeURIComponent(x); }
+  function lang() { return document.documentElement.lang === "en" ? "en" : "ar"; }
+  function isHome() {
+    var p = location.pathname;
+    return /\/$/.test(p) || /index\.html$/.test(p);
+  }
+  var DATA = null;
+  function loadData() {
+    if (DATA) return Promise.resolve(DATA);
+    return fetch("content/" + lang() + ".json", { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (d) { DATA = d; return d; });
+  }
+  function esc2(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
+  function build(d) {
+    var items = ((d.services && d.services.items) || []).filter(function (x) { return x.price; }).slice(0, 6);
+    if (!items.length) return "";
+    var c = d.calc || {};
+    return '<section class="calc" id="calc" data-msg-hdr="' + esc2(c.msgHdr) + '" data-unit="' + esc2(c.unit) + '"' +
+      ' data-pick-l="' + esc2(c.pickL) + '" data-total-l="' + esc2(c.totalL) + '"><div class="container"><div class="calc-in">' +
+      '<div class="calc-hd"><span class="kicker">' + esc2(c.kicker) + "</span><h2>" + esc2(c.h) + "</h2><p>" + esc2(c.p) + "</p></div>" +
+      '<div class="calc-bd">' +
+      '<div class="calc-f"><span class="calc-l">' + esc2(c.pickL) + '<b id="lyCount">0</b></span><div class="calc-opts" id="lyPick">' +
+      items.map(function (x) {
+        return '<button type="button" data-price="' + x.price + '" data-name="' + esc2(x.name) + '" aria-pressed="false"><i>+</i>' + esc2(x.name) + "<small>" + x.price + "</small></button>";
+      }).join("") + "</div></div>" +
+      '<div class="calc-out"><span>' + esc2(c.totalL) + '</span><b id="lyTotal">0</b><small>' + esc2(c.unit) + "</small></div>" +
+      '<a class="btn wa calc-cta" id="lyCta" href="#" target="_blank" rel="noopener">' + esc2(c.cta) + "</a>" +
+      '<p class="calc-note">' + esc2(c.note) + "</p>" +
+      "</div></div></div></section>";
+  }
+  function calc() {
+    if (document.getElementById("calc")) return;
+    if (!isHome()) return;
+    var host = document.getElementById("main");
+    if (!host || !host.children.length) return;
+    loadData().then(function (d) {
+      if (document.getElementById("calc") || !isHome()) return;
+      var html = build(d);
+      if (!html) return;
+      host.insertAdjacentHTML("beforeend", html);
+      wire();
+    }).catch(function () {});
+  }
+  function wire() {
+    var box = document.getElementById("calc");
+    if (!box || box.__w) return;
+    box.__w = 1;
+    var tot = document.getElementById("lyTotal"), cnt = document.getElementById("lyCount");
+    var cta = document.getElementById("lyCta");
+    var unit = box.getAttribute("data-unit") || "";
+    function chosen() {
+      var out = [];
+      Array.prototype.forEach.call(box.querySelectorAll("#lyPick button.on"), function (b) {
+        out.push({ price: parseFloat(b.getAttribute("data-price")) || 0, name: b.getAttribute("data-name") });
+      });
+      return out;
+    }
+    function render() {
+      var list = chosen(), total = 0;
+      list.forEach(function (x) { total += x.price; });
+      animNum(tot, total);
+      if (cnt) cnt.textContent = list.length;
+      var msg = box.getAttribute("data-msg-hdr") + "\n" +
+        list.map(function (x) { return "• " + x.name + " — " + x.price + " " + unit; }).join("\n") +
+        (list.length ? "\n" + box.getAttribute("data-total-l") + ": " + total + " " + unit : "");
+      if (cta) {
+        cta.href = list.length ? waLink(msg) : "#";
+        cta.classList.toggle("off", !list.length);
+        cta.style.opacity = list.length ? "" : ".5";
+      }
+    }
+    box.addEventListener("click", function (e) {
+      var b = e.target.closest("#lyPick button");
+      if (!b) return;
+      var on = b.classList.toggle("on");
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.querySelector("i").textContent = on ? "✓" : "+";
+      render();
+    });
+    render();
+    enhance();
+  }
+
+  function boot() {
+    var host = document.getElementById("main");
+    if (host && !host.__mo) {
+      host.__mo = 1;
+      new MutationObserver(function () { setTimeout(function () { enhance(); calc(); }, 60); }).observe(host, { childList: true });
+    }
+    enhance(); calc();
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+  var iv = setInterval(function () {
+    var host = document.getElementById("main");
+    if (host && host.children.length) { clearInterval(iv); boot(); }
+  }, 80);
+})();

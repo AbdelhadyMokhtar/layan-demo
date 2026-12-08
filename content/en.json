@@ -1,766 +1,777 @@
 {
- "meta": {
-  "locale": "en",
-  "currency": "EGP",
-  "minutes": "min",
-  "switchLabel": "العربية",
-  "switchTo": "ar"
- },
- "brand": {
-  "name": "Layan",
-  "tagline": "Salon & Spa"
- },
- "common": {
-  "skip": "Skip to content",
-  "menu": "Menu",
-  "bookNow": "Book now",
-  "bookWhatsapp": "Book on WhatsApp",
-  "from": "From",
-  "details": "Details",
-  "viewAll": "View all",
-  "openNow": "Open now",
-  "closedNow": "Closed now",
-  "closesAt": "Closes at {t}",
-  "opensAt": "Opens at {t}",
-  "closedToday": "Closed today",
-  "all": "All",
-  "whatsapp": "WhatsApp",
-  "map": "Map",
-  "hours": "Opening hours",
-  "call": "Call us",
-  "close": "Close",
-  "waHello": "Hello Layan, I would like to ask about your services.",
-  "notFound": "We could not find that page.",
-  "backServices": "Back to services",
-  "theme": "Colour theme",
-  "presetNames": {
-   "rose": "Rose",
-   "sage": "Sage",
-   "lavender": "Lavender",
-   "noir": "Noir & gold"
+  "meta": {
+    "locale": "en",
+    "currency": "EGP",
+    "minutes": "min",
+    "switchLabel": "العربية",
+    "switchTo": "ar"
   },
-  "rights": "All rights reserved",
-  "demoNote": "Demo site: the name, prices and address are samples you can edit."
- },
- "nav": {
-  "home": "Home",
-  "services": "Services & prices",
-  "team": "Our team",
-  "gallery": "Gallery",
-  "offers": "Offers",
-  "contact": "Contact"
- },
- "pages": {
+  "brand": {
+    "name": "Layan",
+    "tagline": "Salon & Spa"
+  },
+  "common": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "bookNow": "Book now",
+    "bookWhatsapp": "Book on WhatsApp",
+    "from": "From",
+    "details": "Details",
+    "viewAll": "View all",
+    "openNow": "Open now",
+    "closedNow": "Closed now",
+    "closesAt": "Closes at {t}",
+    "opensAt": "Opens at {t}",
+    "closedToday": "Closed today",
+    "all": "All",
+    "whatsapp": "WhatsApp",
+    "map": "Map",
+    "hours": "Opening hours",
+    "call": "Call us",
+    "close": "Close",
+    "waHello": "Hello Layan, I would like to ask about your services.",
+    "notFound": "We could not find that page.",
+    "backServices": "Back to services",
+    "theme": "Colour theme",
+    "presetNames": {
+      "rose": "Rose",
+      "sage": "Sage",
+      "lavender": "Lavender",
+      "noir": "Noir & gold"
+    },
+    "rights": "All rights reserved",
+    "demoNote": "Demo site: the name, prices and address are samples you can edit."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services & prices",
+    "team": "Our team",
+    "gallery": "Gallery",
+    "offers": "Offers",
+    "contact": "Contact"
+  },
+  "pages": {
+    "home": {
+      "title": "Layan | Salon & Spa",
+      "description": "Layan Salon & Spa: hair, skin, nails and bridal makeup. Book your appointment on WhatsApp in a minute."
+    },
+    "services": {
+      "title": "Services & prices | Layan",
+      "description": "Layan price list: haircuts, colour, keratin, nails, skin care, spa and makeup."
+    },
+    "service": {
+      "title": "Service | Layan",
+      "description": "Service details, price, duration and stylists at Layan."
+    },
+    "team": {
+      "title": "Our team | Layan",
+      "description": "Meet the Layan stylists and what each one specialises in."
+    },
+    "gallery": {
+      "title": "Gallery | Layan",
+      "description": "A look at the Layan atmosphere and our work."
+    },
+    "offers": {
+      "title": "Offers | Layan",
+      "description": "Current Layan offers and packages. Claim them on WhatsApp."
+    },
+    "contact": {
+      "title": "Contact & booking | Layan",
+      "description": "Layan address, opening hours and WhatsApp number. Book your appointment directly."
+    }
+  },
   "home": {
-   "title": "Layan | Salon & Spa",
-   "description": "Layan Salon & Spa: hair, skin, nails and bridal makeup. Book your appointment on WhatsApp in a minute."
+    "hero": {
+      "eyebrow": "Salon & spa for women",
+      "title": "Time for yourself, with a calm and elegant touch",
+      "text": "Hair, skin and nail care, relaxing spa sessions, and makeup for brides and occasions. In a private, comfortable space with skilled specialists.",
+      "cta1": "Book your visit",
+      "cta2": "See prices",
+      "artLabel": "Decorative illustration of an arch and a lotus flower"
+    },
+    "stats": [
+      {
+        "n": "8+",
+        "t": "years of experience"
+      },
+      {
+        "n": "5",
+        "t": "skilled specialists"
+      },
+      {
+        "n": "14",
+        "t": "services"
+      },
+      {
+        "n": "4.9",
+        "t": "client rating"
+      }
+    ],
+    "featuredTitle": "Services our clients love",
+    "featuredIntro": "Pick a service to see details and price, then book in a few steps.",
+    "whyTitle": "Why Layan?",
+    "why": [
+      {
+        "icon": "✿",
+        "title": "Full privacy",
+        "text": "Closed private rooms and an all-female team."
+      },
+      {
+        "icon": "❖",
+        "title": "Trusted products",
+        "text": "Well-known brands, and we tell you what we use before we start."
+      },
+      {
+        "icon": "◷",
+        "title": "On-time visits",
+        "text": "We respect your time, and booking takes a minute on WhatsApp."
+      },
+      {
+        "icon": "♡",
+        "title": "Clear prices",
+        "text": "Every price is on the list. No surprises."
+      }
+    ],
+    "offersTitle": "This month's offers",
+    "teamTitle": "The Layan team",
+    "teamIntro": "Specialists who listen to what you like.",
+    "testimonialsTitle": "What clients say",
+    "testimonials": [
+      {
+        "name": "Sara M.",
+        "text": "The place is calm and spotless, and my hair came out of the keratin session smoother than I expected."
+      },
+      {
+        "name": "Heba A.",
+        "text": "My engagement makeup was light and lasted until the end of the night. Thank you Dina."
+      },
+      {
+        "name": "Mona F.",
+        "text": "Booking on WhatsApp was quick and my appointment started right on time."
+      }
+    ],
+    "cta": {
+      "title": "Ready for your visit?",
+      "text": "Send us the service and a time that suits you. We confirm on WhatsApp."
+    }
   },
   "services": {
-   "title": "Services & prices | Layan",
-   "description": "Layan price list: haircuts, colour, keratin, nails, skin care, spa and makeup."
-  },
-  "service": {
-   "title": "Service | Layan",
-   "description": "Service details, price, duration and stylists at Layan."
+    "title": "Services and price list",
+    "intro": "Tap a service for details. Prices are in Egyptian pounds and may vary slightly with hair length.",
+    "categories": [
+      {
+        "id": "hair",
+        "name": "Hair"
+      },
+      {
+        "id": "nails",
+        "name": "Nails"
+      },
+      {
+        "id": "skin",
+        "name": "Skin"
+      },
+      {
+        "id": "spa",
+        "name": "Spa & body"
+      },
+      {
+        "id": "makeup",
+        "name": "Makeup & lashes"
+      }
+    ],
+    "items": [
+      {
+        "id": "haircut",
+        "cat": "hair",
+        "name": "Cut & styling",
+        "desc": "A cut that suits your face, with a consultation first.",
+        "long": "We start with a short chat about the look you want, then wash, cut and style. Good for a new cut or a regular trim.",
+        "duration": 60,
+        "price": 250,
+        "includes": [
+          "Consultation before cutting",
+          "Wash and scalp massage",
+          "Full cut and styling"
+        ]
+      },
+      {
+        "id": "color",
+        "cat": "hair",
+        "name": "Colour & highlights",
+        "desc": "Natural or bold shades that keep your hair healthy.",
+        "long": "We choose the shade with you based on your current hair and skin tone. Hair is protected during colouring and finished with a treatment to lock the colour in.",
+        "duration": 150,
+        "price": 900,
+        "includes": [
+          "Shade choice with your stylist",
+          "Hair protection while colouring",
+          "Wash and styling"
+        ]
+      },
+      {
+        "id": "keratin",
+        "cat": "hair",
+        "name": "Keratin treatment",
+        "desc": "Smoother, easier hair for months.",
+        "long": "A treatment that cuts frizz and adds clear shine. Final time and price depend on length and thickness, and we tell you the price before we start.",
+        "duration": 180,
+        "price": 1800,
+        "includes": [
+          "Hair condition check",
+          "Treatment and straightening",
+          "Aftercare instructions"
+        ]
+      },
+      {
+        "id": "blowdry",
+        "cat": "hair",
+        "name": "Blow-dry & style",
+        "desc": "A sleek or wavy style for any occasion.",
+        "long": "Wash, blow-dry and style as you like: sleek, waves, or a light updo. Great for events and nights out.",
+        "duration": 45,
+        "price": 200,
+        "includes": [
+          "Wash with a suitable shampoo",
+          "Blow-dry and style",
+          "Light hold spray"
+        ]
+      },
+      {
+        "id": "manicure",
+        "cat": "nails",
+        "name": "Manicure",
+        "desc": "Nail and cuticle care with regular or gel polish.",
+        "long": "Trim, shape, soak and cuticle care, then a gentle hand massage and polish in the shade you choose.",
+        "duration": 45,
+        "price": 180,
+        "includes": [
+          "Soak and clean",
+          "Nail shaping",
+          "Hand massage",
+          "Polish"
+        ]
+      },
+      {
+        "id": "pedicure",
+        "cat": "nails",
+        "name": "Pedicure",
+        "desc": "Soft, clean feet with a relaxing massage.",
+        "long": "A warm soak, dead skin removal, trim and a foot and leg massage, then polish of your choice. Sterilised tools for every client.",
+        "duration": 60,
+        "price": 220,
+        "includes": [
+          "Warm soak",
+          "Dead skin removal",
+          "Foot massage",
+          "Polish"
+        ]
+      },
+      {
+        "id": "facial",
+        "cat": "skin",
+        "name": "Deep cleansing facial",
+        "desc": "Pore cleansing, brightening and moisture for your skin type.",
+        "long": "We identify your skin type first, then deep cleanse, steam, apply a suitable mask and massage your face. We suggest repeating it monthly.",
+        "duration": 60,
+        "price": 450,
+        "includes": [
+          "Skin type check",
+          "Deep cleanse and steam",
+          "Suitable mask",
+          "Protective cream"
+        ]
+      },
+      {
+        "id": "hydra",
+        "cat": "skin",
+        "name": "Intensive hydration",
+        "desc": "An instant glow before special occasions.",
+        "long": "A multi-step hydration session that gives skin visible freshness. Best two to three days before a wedding or event.",
+        "duration": 75,
+        "price": 750,
+        "includes": [
+          "Gentle exfoliation",
+          "Intensive serum hydration",
+          "Calming mask"
+        ]
+      },
+      {
+        "id": "hammam",
+        "cat": "spa",
+        "name": "Moroccan bath",
+        "desc": "Full-body scrub and cleanse with traditional soap.",
+        "long": "Warm steam, then Moroccan soap, a scrub with the kessa glove and a clay mask, finished with full-body moisturiser. A complete relaxation ritual.",
+        "duration": 90,
+        "price": 600,
+        "includes": [
+          "Warm steam",
+          "Kessa scrub",
+          "Clay mask",
+          "Body moisturiser"
+        ]
+      },
+      {
+        "id": "massage",
+        "cat": "spa",
+        "name": "Relaxation massage",
+        "desc": "Aromatic oils to release tension.",
+        "long": "Slow, calm strokes to ease neck, back and shoulder tension, with natural oils and soft lighting. You choose the pressure.",
+        "duration": 60,
+        "price": 700,
+        "includes": [
+          "Aromatic oils",
+          "Your choice of pressure",
+          "Warm drink afterwards"
+        ]
+      },
+      {
+        "id": "scrub",
+        "cat": "spa",
+        "name": "Body scrub",
+        "desc": "A sugar and oil scrub for soft skin.",
+        "long": "A gentle scrub with sugar and natural oils, then rinse and moisturise. Suits dry and sensitive skin.",
+        "duration": 45,
+        "price": 400,
+        "includes": [
+          "Sugar scrub",
+          "Rinse",
+          "Natural butter moisturiser"
+        ]
+      },
+      {
+        "id": "bridal",
+        "cat": "makeup",
+        "name": "Bridal makeup",
+        "desc": "Long-lasting natural makeup with a trial before the wedding.",
+        "long": "The service starts with a trial session to choose your look, then wedding-day makeup with long-wear products. Book early to secure your date.",
+        "duration": 150,
+        "price": 3500,
+        "includes": [
+          "Trial session before the wedding",
+          "Wedding-day makeup",
+          "Lashes and light touch-up",
+          "Hijab styling or hairstyle at an extra cost"
+        ]
+      },
+      {
+        "id": "evening",
+        "cat": "makeup",
+        "name": "Evening makeup",
+        "desc": "A look for engagements and parties.",
+        "long": "Makeup to match your dress and the occasion, from soft to bold. Includes skin prep and setting.",
+        "duration": 75,
+        "price": 800,
+        "includes": [
+          "Skin prep",
+          "Full makeup",
+          "Setting"
+        ]
+      },
+      {
+        "id": "lashes",
+        "cat": "makeup",
+        "name": "Lash extensions",
+        "desc": "Light and natural, or full for occasions.",
+        "long": "Applied one by one with safe materials in several styles. We show you how to look after them so they last.",
+        "duration": 90,
+        "price": 350,
+        "includes": [
+          "Length and volume choice",
+          "One-by-one application",
+          "Aftercare guide"
+        ]
+      }
+    ],
+    "labels": {
+      "includesTitle": "What's included",
+      "stylistsTitle": "Specialists",
+      "relatedTitle": "You may also like",
+      "bookThis": "Book this service",
+      "duration": "Duration",
+      "price": "Price",
+      "priceNote": "The final price is confirmed on WhatsApp before your visit."
+    }
   },
   "team": {
-   "title": "Our team | Layan",
-   "description": "Meet the Layan stylists and what each one specialises in."
+    "title": "The Layan specialists",
+    "intro": "An all-female team. Each one has a specialty she does best.",
+    "bookWith": "Book with {name}",
+    "specialty": "Specialty",
+    "members": [
+      {
+        "id": "layla",
+        "name": "Layla",
+        "role": "Head hair stylist",
+        "bio": "Nine years of cutting, styling and keratin. She always starts by asking what you dislike about your hair now.",
+        "skills": [
+          "Cutting",
+          "Keratin",
+          "Styling"
+        ],
+        "services": [
+          "haircut",
+          "blowdry",
+          "keratin"
+        ],
+        "avatar": {
+          "style": "long",
+          "skin": 0,
+          "hair": 0,
+          "v": 0
+        }
+      },
+      {
+        "id": "mariam",
+        "name": "Mariam",
+        "role": "Hair colour expert",
+        "bio": "She loves warm natural shades and takes care to protect hair while colouring.",
+        "skills": [
+          "Colour",
+          "Highlights",
+          "Cutting"
+        ],
+        "services": [
+          "color",
+          "haircut"
+        ],
+        "avatar": {
+          "style": "bob",
+          "skin": 3,
+          "hair": 2,
+          "v": 1
+        }
+      },
+      {
+        "id": "nour",
+        "name": "Nour",
+        "role": "Nail specialist",
+        "bio": "Precise with shaping and strict about hygiene. She sterilises every tool in front of you.",
+        "skills": [
+          "Manicure",
+          "Pedicure",
+          "Gel"
+        ],
+        "services": [
+          "manicure",
+          "pedicure"
+        ],
+        "avatar": {
+          "style": "bun",
+          "skin": 1,
+          "hair": 1,
+          "v": 2
+        }
+      },
+      {
+        "id": "salma",
+        "name": "Salma",
+        "role": "Skin & spa specialist",
+        "bio": "She looks at your skin type before any product, and gives calm massage and Moroccan bath sessions.",
+        "skills": [
+          "Skin",
+          "Massage",
+          "Moroccan bath"
+        ],
+        "services": [
+          "facial",
+          "hydra",
+          "massage",
+          "scrub",
+          "hammam"
+        ],
+        "avatar": {
+          "style": "hijab",
+          "skin": 2,
+          "hair": 3,
+          "v": 3
+        }
+      },
+      {
+        "id": "dina",
+        "name": "Dina",
+        "role": "Makeup artist",
+        "bio": "Bridal and evening makeup with a natural finish that lasts all night.",
+        "skills": [
+          "Bridal",
+          "Evening",
+          "Lashes"
+        ],
+        "services": [
+          "bridal",
+          "evening",
+          "lashes"
+        ],
+        "avatar": {
+          "style": "long",
+          "skin": 4,
+          "hair": 4,
+          "v": 0
+        }
+      }
+    ]
   },
   "gallery": {
-   "title": "Gallery | Layan",
-   "description": "A look at the Layan atmosphere and our work."
+    "title": "Layan gallery",
+    "intro": "Artful glimpses of the Layan atmosphere. Replace these illustrations with your own salon photos.",
+    "view": "View larger",
+    "filters": [
+      {
+        "id": "all",
+        "name": "All"
+      },
+      {
+        "id": "hair",
+        "name": "Hair"
+      },
+      {
+        "id": "skin",
+        "name": "Skin & spa"
+      },
+      {
+        "id": "makeup",
+        "name": "Makeup"
+      },
+      {
+        "id": "place",
+        "name": "The space"
+      }
+    ],
+    "items": [
+      {
+        "cat": "place",
+        "title": "Reception corner",
+        "art": "arch",
+        "v": 0,
+        "tall": false
+      },
+      {
+        "cat": "skin",
+        "title": "Spa oils",
+        "art": "bottles",
+        "v": 1,
+        "tall": true
+      },
+      {
+        "cat": "hair",
+        "title": "Cut & styling",
+        "art": "scissors",
+        "v": 0,
+        "tall": false
+      },
+      {
+        "cat": "skin",
+        "title": "Warm stone session",
+        "art": "stones",
+        "v": 2,
+        "tall": true
+      },
+      {
+        "cat": "makeup",
+        "title": "Makeup corner",
+        "art": "mirror",
+        "v": 1,
+        "tall": false
+      },
+      {
+        "cat": "place",
+        "title": "Relaxation room",
+        "art": "candle",
+        "v": 0,
+        "tall": true
+      },
+      {
+        "cat": "hair",
+        "title": "Hair colour",
+        "art": "waves",
+        "v": 3,
+        "tall": false
+      },
+      {
+        "cat": "skin",
+        "title": "Skin care",
+        "art": "lotus",
+        "v": 1,
+        "tall": false
+      },
+      {
+        "cat": "makeup",
+        "title": "Bridal look",
+        "art": "bloom",
+        "v": 2,
+        "tall": true
+      },
+      {
+        "cat": "place",
+        "title": "Plant corner",
+        "art": "leaves",
+        "v": 0,
+        "tall": false
+      }
+    ]
   },
   "offers": {
-   "title": "Offers | Layan",
-   "description": "Current Layan offers and packages. Claim them on WhatsApp."
+    "title": "Offers and packages",
+    "intro": "Limited-time offers. Tap the button to send your request on WhatsApp.",
+    "claim": "Claim on WhatsApp",
+    "validLabel": "Valid",
+    "termsTitle": "Offer terms",
+    "terms": [
+      "Offers cannot be combined.",
+      "Advance booking is required.",
+      "Prices are in Egyptian pounds."
+    ],
+    "items": [
+      {
+        "id": "bride",
+        "badge": "For brides",
+        "title": "Bride package",
+        "text": "Bridal makeup with an intensive hydration session two days before the wedding.",
+        "price": 3990,
+        "old": 4250,
+        "valid": "Until the end of the month",
+        "services": [
+          "bridal",
+          "hydra"
+        ]
+      },
+      {
+        "id": "spa",
+        "badge": "Most popular",
+        "title": "Full spa day",
+        "text": "Moroccan bath, relaxation massage and a manicure.",
+        "price": 1350,
+        "old": 1480,
+        "valid": "Every day except Friday",
+        "services": [
+          "hammam",
+          "massage",
+          "manicure"
+        ]
+      },
+      {
+        "id": "friends",
+        "badge": "For two friends",
+        "title": "Friends offer",
+        "text": "Book two people for manicure and pedicure and the second pedicure is half price.",
+        "price": 690,
+        "old": 800,
+        "valid": "Sunday to Wednesday",
+        "services": [
+          "manicure",
+          "pedicure"
+        ]
+      },
+      {
+        "id": "first",
+        "badge": "New client",
+        "title": "First visit",
+        "text": "A discount on the deep cleansing facial on your first visit.",
+        "price": 350,
+        "old": 450,
+        "valid": "Once per client",
+        "services": [
+          "facial"
+        ]
+      }
+    ]
   },
   "contact": {
-   "title": "Contact & booking | Layan",
-   "description": "Layan address, opening hours and WhatsApp number. Book your appointment directly."
-  }
- },
- "home": {
-  "hero": {
-   "eyebrow": "Salon & spa for women",
-   "title": "Time for yourself, with a calm and elegant touch",
-   "text": "Hair, skin and nail care, relaxing spa sessions, and makeup for brides and occasions. In a private, comfortable space with skilled specialists.",
-   "cta1": "Book your visit",
-   "cta2": "See prices",
-   "artLabel": "Decorative illustration of an arch and a lotus flower"
+    "title": "Get in touch",
+    "intro": "Message us on WhatsApp or book your appointment with the form.",
+    "address": {
+      "title": "Address",
+      "text": "24 Example Street, Zamalek, Cairo"
+    },
+    "phoneTitle": "Phone & WhatsApp",
+    "emailTitle": "Email",
+    "hoursTitle": "Opening hours",
+    "hours": [
+      {
+        "days": "Saturday to Thursday",
+        "time": "10 AM – 10 PM"
+      },
+      {
+        "days": "Friday",
+        "time": "2 PM – 10 PM"
+      }
+    ],
+    "weekdays": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "mapTitle": "Find us",
+    "showMap": "Show map",
+    "openMaps": "Open in Google Maps",
+    "mapNote": "The map loads only when you tap.",
+    "faqTitle": "Common questions",
+    "faq": [
+      {
+        "q": "Is the team all female?",
+        "a": "Yes. The salon is women only and has closed private rooms."
+      },
+      {
+        "q": "How do I change or cancel my appointment?",
+        "a": "Message us on WhatsApp at least six hours before and we will find you another time."
+      },
+      {
+        "q": "How long is a bridal makeup trial?",
+        "a": "About an hour and a half. We prefer it two weeks before the wedding."
+      },
+      {
+        "q": "Can I pay by card?",
+        "a": "Yes, we accept cash and cards. Edit this answer to match your salon."
+      }
+    ]
   },
-  "stats": [
-   {
-    "n": "8+",
-    "t": "years of experience"
-   },
-   {
-    "n": "5",
-    "t": "skilled specialists"
-   },
-   {
-    "n": "14",
-    "t": "services"
-   },
-   {
-    "n": "4.9",
-    "t": "client rating"
-   }
-  ],
-  "featuredTitle": "Services our clients love",
-  "featuredIntro": "Pick a service to see details and price, then book in a few steps.",
-  "whyTitle": "Why Layan?",
-  "why": [
-   {
-    "icon": "✿",
-    "title": "Full privacy",
-    "text": "Closed private rooms and an all-female team."
-   },
-   {
-    "icon": "❖",
-    "title": "Trusted products",
-    "text": "Well-known brands, and we tell you what we use before we start."
-   },
-   {
-    "icon": "◷",
-    "title": "On-time visits",
-    "text": "We respect your time, and booking takes a minute on WhatsApp."
-   },
-   {
-    "icon": "♡",
-    "title": "Clear prices",
-    "text": "Every price is on the list. No surprises."
-   }
-  ],
-  "offersTitle": "This month's offers",
-  "teamTitle": "The Layan team",
-  "teamIntro": "Specialists who listen to what you like.",
-  "testimonialsTitle": "What clients say",
-  "testimonials": [
-   {
-    "name": "Sara M.",
-    "text": "The place is calm and spotless, and my hair came out of the keratin session smoother than I expected."
-   },
-   {
-    "name": "Heba A.",
-    "text": "My engagement makeup was light and lasted until the end of the night. Thank you Dina."
-   },
-   {
-    "name": "Mona F.",
-    "text": "Booking on WhatsApp was quick and my appointment started right on time."
-   }
-  ],
-  "cta": {
-   "title": "Ready for your visit?",
-   "text": "Send us the service and a time that suits you. We confirm on WhatsApp."
-  }
- },
- "services": {
-  "title": "Services and price list",
-  "intro": "Tap a service for details. Prices are in Egyptian pounds and may vary slightly with hair length.",
-  "categories": [
-   {
-    "id": "hair",
-    "name": "Hair"
-   },
-   {
-    "id": "nails",
-    "name": "Nails"
-   },
-   {
-    "id": "skin",
-    "name": "Skin"
-   },
-   {
-    "id": "spa",
-    "name": "Spa & body"
-   },
-   {
-    "id": "makeup",
-    "name": "Makeup & lashes"
-   }
-  ],
-  "items": [
-   {
-    "id": "haircut",
-    "cat": "hair",
-    "name": "Cut & styling",
-    "desc": "A cut that suits your face, with a consultation first.",
-    "long": "We start with a short chat about the look you want, then wash, cut and style. Good for a new cut or a regular trim.",
-    "duration": 60,
-    "price": 250,
-    "includes": [
-     "Consultation before cutting",
-     "Wash and scalp massage",
-     "Full cut and styling"
-    ]
-   },
-   {
-    "id": "color",
-    "cat": "hair",
-    "name": "Colour & highlights",
-    "desc": "Natural or bold shades that keep your hair healthy.",
-    "long": "We choose the shade with you based on your current hair and skin tone. Hair is protected during colouring and finished with a treatment to lock the colour in.",
-    "duration": 150,
-    "price": 900,
-    "includes": [
-     "Shade choice with your stylist",
-     "Hair protection while colouring",
-     "Wash and styling"
-    ]
-   },
-   {
-    "id": "keratin",
-    "cat": "hair",
-    "name": "Keratin treatment",
-    "desc": "Smoother, easier hair for months.",
-    "long": "A treatment that cuts frizz and adds clear shine. Final time and price depend on length and thickness, and we tell you the price before we start.",
-    "duration": 180,
-    "price": 1800,
-    "includes": [
-     "Hair condition check",
-     "Treatment and straightening",
-     "Aftercare instructions"
-    ]
-   },
-   {
-    "id": "blowdry",
-    "cat": "hair",
-    "name": "Blow-dry & style",
-    "desc": "A sleek or wavy style for any occasion.",
-    "long": "Wash, blow-dry and style as you like: sleek, waves, or a light updo. Great for events and nights out.",
-    "duration": 45,
-    "price": 200,
-    "includes": [
-     "Wash with a suitable shampoo",
-     "Blow-dry and style",
-     "Light hold spray"
-    ]
-   },
-   {
-    "id": "manicure",
-    "cat": "nails",
-    "name": "Manicure",
-    "desc": "Nail and cuticle care with regular or gel polish.",
-    "long": "Trim, shape, soak and cuticle care, then a gentle hand massage and polish in the shade you choose.",
-    "duration": 45,
-    "price": 180,
-    "includes": [
-     "Soak and clean",
-     "Nail shaping",
-     "Hand massage",
-     "Polish"
-    ]
-   },
-   {
-    "id": "pedicure",
-    "cat": "nails",
-    "name": "Pedicure",
-    "desc": "Soft, clean feet with a relaxing massage.",
-    "long": "A warm soak, dead skin removal, trim and a foot and leg massage, then polish of your choice. Sterilised tools for every client.",
-    "duration": 60,
-    "price": 220,
-    "includes": [
-     "Warm soak",
-     "Dead skin removal",
-     "Foot massage",
-     "Polish"
-    ]
-   },
-   {
-    "id": "facial",
-    "cat": "skin",
-    "name": "Deep cleansing facial",
-    "desc": "Pore cleansing, brightening and moisture for your skin type.",
-    "long": "We identify your skin type first, then deep cleanse, steam, apply a suitable mask and massage your face. We suggest repeating it monthly.",
-    "duration": 60,
-    "price": 450,
-    "includes": [
-     "Skin type check",
-     "Deep cleanse and steam",
-     "Suitable mask",
-     "Protective cream"
-    ]
-   },
-   {
-    "id": "hydra",
-    "cat": "skin",
-    "name": "Intensive hydration",
-    "desc": "An instant glow before special occasions.",
-    "long": "A multi-step hydration session that gives skin visible freshness. Best two to three days before a wedding or event.",
-    "duration": 75,
-    "price": 750,
-    "includes": [
-     "Gentle exfoliation",
-     "Intensive serum hydration",
-     "Calming mask"
-    ]
-   },
-   {
-    "id": "hammam",
-    "cat": "spa",
-    "name": "Moroccan bath",
-    "desc": "Full-body scrub and cleanse with traditional soap.",
-    "long": "Warm steam, then Moroccan soap, a scrub with the kessa glove and a clay mask, finished with full-body moisturiser. A complete relaxation ritual.",
-    "duration": 90,
-    "price": 600,
-    "includes": [
-     "Warm steam",
-     "Kessa scrub",
-     "Clay mask",
-     "Body moisturiser"
-    ]
-   },
-   {
-    "id": "massage",
-    "cat": "spa",
-    "name": "Relaxation massage",
-    "desc": "Aromatic oils to release tension.",
-    "long": "Slow, calm strokes to ease neck, back and shoulder tension, with natural oils and soft lighting. You choose the pressure.",
-    "duration": 60,
-    "price": 700,
-    "includes": [
-     "Aromatic oils",
-     "Your choice of pressure",
-     "Warm drink afterwards"
-    ]
-   },
-   {
-    "id": "scrub",
-    "cat": "spa",
-    "name": "Body scrub",
-    "desc": "A sugar and oil scrub for soft skin.",
-    "long": "A gentle scrub with sugar and natural oils, then rinse and moisturise. Suits dry and sensitive skin.",
-    "duration": 45,
-    "price": 400,
-    "includes": [
-     "Sugar scrub",
-     "Rinse",
-     "Natural butter moisturiser"
-    ]
-   },
-   {
-    "id": "bridal",
-    "cat": "makeup",
-    "name": "Bridal makeup",
-    "desc": "Long-lasting natural makeup with a trial before the wedding.",
-    "long": "The service starts with a trial session to choose your look, then wedding-day makeup with long-wear products. Book early to secure your date.",
-    "duration": 150,
-    "price": 3500,
-    "includes": [
-     "Trial session before the wedding",
-     "Wedding-day makeup",
-     "Lashes and light touch-up",
-     "Hijab styling or hairstyle at an extra cost"
-    ]
-   },
-   {
-    "id": "evening",
-    "cat": "makeup",
-    "name": "Evening makeup",
-    "desc": "A look for engagements and parties.",
-    "long": "Makeup to match your dress and the occasion, from soft to bold. Includes skin prep and setting.",
-    "duration": 75,
-    "price": 800,
-    "includes": [
-     "Skin prep",
-     "Full makeup",
-     "Setting"
-    ]
-   },
-   {
-    "id": "lashes",
-    "cat": "makeup",
-    "name": "Lash extensions",
-    "desc": "Light and natural, or full for occasions.",
-    "long": "Applied one by one with safe materials in several styles. We show you how to look after them so they last.",
-    "duration": 90,
-    "price": 350,
-    "includes": [
-     "Length and volume choice",
-     "One-by-one application",
-     "Aftercare guide"
-    ]
-   }
-  ],
-  "labels": {
-   "includesTitle": "What's included",
-   "stylistsTitle": "Specialists",
-   "relatedTitle": "You may also like",
-   "bookThis": "Book this service",
-   "duration": "Duration",
-   "price": "Price",
-   "priceNote": "The final price is confirmed on WhatsApp before your visit."
-  }
- },
- "team": {
-  "title": "The Layan specialists",
-  "intro": "An all-female team. Each one has a specialty she does best.",
-  "bookWith": "Book with {name}",
-  "specialty": "Specialty",
-  "members": [
-   {
-    "id": "layla",
-    "name": "Layla",
-    "role": "Head hair stylist",
-    "bio": "Nine years of cutting, styling and keratin. She always starts by asking what you dislike about your hair now.",
-    "skills": [
-     "Cutting",
-     "Keratin",
-     "Styling"
-    ],
-    "services": [
-     "haircut",
-     "blowdry",
-     "keratin"
-    ],
-    "avatar": {
-     "style": "long",
-     "skin": 0,
-     "hair": 0,
-     "v": 0
-    }
-   },
-   {
-    "id": "mariam",
-    "name": "Mariam",
-    "role": "Hair colour expert",
-    "bio": "She loves warm natural shades and takes care to protect hair while colouring.",
-    "skills": [
-     "Colour",
-     "Highlights",
-     "Cutting"
-    ],
-    "services": [
-     "color",
-     "haircut"
-    ],
-    "avatar": {
-     "style": "bob",
-     "skin": 3,
-     "hair": 2,
-     "v": 1
-    }
-   },
-   {
-    "id": "nour",
-    "name": "Nour",
-    "role": "Nail specialist",
-    "bio": "Precise with shaping and strict about hygiene. She sterilises every tool in front of you.",
-    "skills": [
-     "Manicure",
-     "Pedicure",
-     "Gel"
-    ],
-    "services": [
-     "manicure",
-     "pedicure"
-    ],
-    "avatar": {
-     "style": "bun",
-     "skin": 1,
-     "hair": 1,
-     "v": 2
-    }
-   },
-   {
-    "id": "salma",
-    "name": "Salma",
-    "role": "Skin & spa specialist",
-    "bio": "She looks at your skin type before any product, and gives calm massage and Moroccan bath sessions.",
-    "skills": [
-     "Skin",
-     "Massage",
-     "Moroccan bath"
-    ],
-    "services": [
-     "facial",
-     "hydra",
-     "massage",
-     "scrub",
-     "hammam"
-    ],
-    "avatar": {
-     "style": "hijab",
-     "skin": 2,
-     "hair": 3,
-     "v": 3
-    }
-   },
-   {
-    "id": "dina",
-    "name": "Dina",
-    "role": "Makeup artist",
-    "bio": "Bridal and evening makeup with a natural finish that lasts all night.",
-    "skills": [
-     "Bridal",
-     "Evening",
-     "Lashes"
-    ],
-    "services": [
-     "bridal",
-     "evening",
-     "lashes"
-    ],
-    "avatar": {
-     "style": "long",
-     "skin": 4,
-     "hair": 4,
-     "v": 0
-    }
-   }
-  ]
- },
- "gallery": {
-  "title": "Layan gallery",
-  "intro": "Artful glimpses of the Layan atmosphere. Replace these illustrations with your own salon photos.",
-  "view": "View larger",
-  "filters": [
-   {
-    "id": "all",
-    "name": "All"
-   },
-   {
-    "id": "hair",
-    "name": "Hair"
-   },
-   {
-    "id": "skin",
-    "name": "Skin & spa"
-   },
-   {
-    "id": "makeup",
-    "name": "Makeup"
-   },
-   {
-    "id": "place",
-    "name": "The space"
-   }
-  ],
-  "items": [
-   {
-    "cat": "place",
-    "title": "Reception corner",
-    "art": "arch",
-    "v": 0,
-    "tall": false
-   },
-   {
-    "cat": "skin",
-    "title": "Spa oils",
-    "art": "bottles",
-    "v": 1,
-    "tall": true
-   },
-   {
-    "cat": "hair",
-    "title": "Cut & styling",
-    "art": "scissors",
-    "v": 0,
-    "tall": false
-   },
-   {
-    "cat": "skin",
-    "title": "Warm stone session",
-    "art": "stones",
-    "v": 2,
-    "tall": true
-   },
-   {
-    "cat": "makeup",
-    "title": "Makeup corner",
-    "art": "mirror",
-    "v": 1,
-    "tall": false
-   },
-   {
-    "cat": "place",
-    "title": "Relaxation room",
-    "art": "candle",
-    "v": 0,
-    "tall": true
-   },
-   {
-    "cat": "hair",
-    "title": "Hair colour",
-    "art": "waves",
-    "v": 3,
-    "tall": false
-   },
-   {
-    "cat": "skin",
-    "title": "Skin care",
-    "art": "lotus",
-    "v": 1,
-    "tall": false
-   },
-   {
-    "cat": "makeup",
-    "title": "Bridal look",
-    "art": "bloom",
-    "v": 2,
-    "tall": true
-   },
-   {
-    "cat": "place",
-    "title": "Plant corner",
-    "art": "leaves",
-    "v": 0,
-    "tall": false
-   }
-  ]
- },
- "offers": {
-  "title": "Offers and packages",
-  "intro": "Limited-time offers. Tap the button to send your request on WhatsApp.",
-  "claim": "Claim on WhatsApp",
-  "validLabel": "Valid",
-  "termsTitle": "Offer terms",
-  "terms": [
-   "Offers cannot be combined.",
-   "Advance booking is required.",
-   "Prices are in Egyptian pounds."
-  ],
-  "items": [
-   {
-    "id": "bride",
-    "badge": "For brides",
-    "title": "Bride package",
-    "text": "Bridal makeup with an intensive hydration session two days before the wedding.",
-    "price": 3990,
-    "old": 4250,
-    "valid": "Until the end of the month",
-    "services": [
-     "bridal",
-     "hydra"
-    ]
-   },
-   {
-    "id": "spa",
-    "badge": "Most popular",
-    "title": "Full spa day",
-    "text": "Moroccan bath, relaxation massage and a manicure.",
-    "price": 1350,
-    "old": 1480,
-    "valid": "Every day except Friday",
-    "services": [
-     "hammam",
-     "massage",
-     "manicure"
-    ]
-   },
-   {
-    "id": "friends",
-    "badge": "For two friends",
-    "title": "Friends offer",
-    "text": "Book two people for manicure and pedicure and the second pedicure is half price.",
-    "price": 690,
-    "old": 800,
-    "valid": "Sunday to Wednesday",
-    "services": [
-     "manicure",
-     "pedicure"
-    ]
-   },
-   {
-    "id": "first",
-    "badge": "New client",
-    "title": "First visit",
-    "text": "A discount on the deep cleansing facial on your first visit.",
-    "price": 350,
-    "old": 450,
-    "valid": "Once per client",
-    "services": [
-     "facial"
-    ]
-   }
-  ]
- },
- "contact": {
-  "title": "Get in touch",
-  "intro": "Message us on WhatsApp or book your appointment with the form.",
-  "address": {
-   "title": "Address",
-   "text": "24 Example Street, Zamalek, Cairo"
+  "booking": {
+    "title": "Book on WhatsApp",
+    "intro": "Choose the service, specialist and time, and we open a ready WhatsApp message for you. Your visit is confirmed once we reply.",
+    "service": "Service",
+    "servicePick": "Choose a service",
+    "stylist": "Specialist",
+    "stylistAny": "Any available specialist",
+    "date": "Date",
+    "time": "Time",
+    "timePick": "Choose a time",
+    "timeFirst": "Choose a date first",
+    "name": "Name",
+    "namePh": "Your name",
+    "submit": "Send request on WhatsApp",
+    "errService": "Choose a service",
+    "errDate": "Choose a date",
+    "errTime": "Choose a time",
+    "errName": "Enter your name",
+    "closed": "The salon is closed that day. Please pick another day.",
+    "noSlots": "No slots are left on that day.",
+    "note": "Nothing is saved on this site. A ready WhatsApp message opens and you send it yourself.",
+    "message": "Hello {brand}, I would like to book an appointment:\n• Service: {service}\n• Specialist: {stylist}\n• Date: {date}\n• Time: {time}\n• Name: {name}",
+    "offerMessage": "Hello {brand}, I would like to claim this offer: {offer}.\n• Name: {name}",
+    "offerNameAsk": "Enter your name to send the request"
   },
-  "phoneTitle": "Phone & WhatsApp",
-  "emailTitle": "Email",
-  "hoursTitle": "Opening hours",
-  "hours": [
-   {
-    "days": "Saturday to Thursday",
-    "time": "10 AM – 10 PM"
-   },
-   {
-    "days": "Friday",
-    "time": "2 PM – 10 PM"
-   }
-  ],
-  "weekdays": [
-   "Sunday",
-   "Monday",
-   "Tuesday",
-   "Wednesday",
-   "Thursday",
-   "Friday",
-   "Saturday"
-  ],
-  "mapTitle": "Find us",
-  "showMap": "Show map",
-  "openMaps": "Open in Google Maps",
-  "mapNote": "The map loads only when you tap.",
-  "faqTitle": "Common questions",
-  "faq": [
-   {
-    "q": "Is the team all female?",
-    "a": "Yes. The salon is women only and has closed private rooms."
-   },
-   {
-    "q": "How do I change or cancel my appointment?",
-    "a": "Message us on WhatsApp at least six hours before and we will find you another time."
-   },
-   {
-    "q": "How long is a bridal makeup trial?",
-    "a": "About an hour and a half. We prefer it two weeks before the wedding."
-   },
-   {
-    "q": "Can I pay by card?",
-    "a": "Yes, we accept cash and cards. Edit this answer to match your salon."
-   }
-  ]
- },
- "booking": {
-  "title": "Book on WhatsApp",
-  "intro": "Choose the service, specialist and time, and we open a ready WhatsApp message for you. Your visit is confirmed once we reply.",
-  "service": "Service",
-  "servicePick": "Choose a service",
-  "stylist": "Specialist",
-  "stylistAny": "Any available specialist",
-  "date": "Date",
-  "time": "Time",
-  "timePick": "Choose a time",
-  "timeFirst": "Choose a date first",
-  "name": "Name",
-  "namePh": "Your name",
-  "submit": "Send request on WhatsApp",
-  "errService": "Choose a service",
-  "errDate": "Choose a date",
-  "errTime": "Choose a time",
-  "errName": "Enter your name",
-  "closed": "The salon is closed that day. Please pick another day.",
-  "noSlots": "No slots are left on that day.",
-  "note": "Nothing is saved on this site. A ready WhatsApp message opens and you send it yourself.",
-  "message": "Hello {brand}, I would like to book an appointment:\n• Service: {service}\n• Specialist: {stylist}\n• Date: {date}\n• Time: {time}\n• Name: {name}",
-  "offerMessage": "Hello {brand}, I would like to claim this offer: {offer}.\n• Name: {name}",
-  "offerNameAsk": "Enter your name to send the request"
- },
- "footer": {
-  "about": "A women's salon and spa in the heart of Cairo. Calm care and clear prices.",
-  "explore": "Links",
-  "follow": "Follow us",
-  "instagram": "Instagram",
-  "facebook": "Facebook",
-  "tiktok": "TikTok",
-  "caseStudy": "Case study"
- }
+  "footer": {
+    "about": "A women's salon and spa in the heart of Cairo. Calm care and clear prices.",
+    "explore": "Links",
+    "follow": "Follow us",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "tiktok": "TikTok",
+    "caseStudy": "Case study"
+  },
+  "calc": {
+    "kicker": "Treatment calculator",
+    "h": "Price your appointment before you book",
+    "p": "Pick the treatments you want. The total updates live and you can send it on WhatsApp.",
+    "pickL": "Treatments",
+    "totalL": "Total",
+    "unit": "EGP",
+    "cta": "Send the appointment on WhatsApp",
+    "note": "Prices are estimates and are confirmed in the salon depending on hair length and condition. The booking is confirmed on WhatsApp.",
+    "msgHdr": "Hello, I would like to book at Layan:"
+  }
 }
